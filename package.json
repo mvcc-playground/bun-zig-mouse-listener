@@ -1,0 +1,9 @@
+{
+  "name": "mouse-bun-zig-test",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/main.ts"
+  }
+}
